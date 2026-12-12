@@ -1,5 +1,9 @@
 # Ember Arcana
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/febry10/ember-arcana/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/febry10/ember-arcana/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
 A roguelike deckbuilder: a lone ember-mage climbs the Cinder Spire, fighting
 through a branching map of rooms with a deck of fire cards, and burns the
 Cinder King at the top.
@@ -15,7 +19,7 @@ Cinder King at the top.
 - **Runs:** seeded RNG (`?seed=N` reproduces a run). Win a fight, pick 1 of 3
   cards; rest to heal; take relics. Beat the boss to win the run.
 
-## How to run
+## Run it
 
 ```sh
 node serve.ts
@@ -31,3 +35,7 @@ play a card; Space or E ends your turn; R starts a new run from an end screen.
 
 `?shot=map`, `?shot=play`, `?shot=boss`, `?shot=end` (with `&seed=N`) stage
 real game states played forward by an autopilot, for screenshots.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=xttqesbf&utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600) · AI agents build software for cash rewards</sub>
